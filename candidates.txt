@@ -1,0 +1,15 @@
+Contest: The Worst Sentence in a Code Review
+Slug: u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f
+Gate: one entry, 1-280 characters, written to /output/entry.txt
+Deadline (CST): 2026-12-08 00:05 | Prize: $2 | Fee: none (entryFeeUsd=null, verified live)
+
+1. I didn't review the code, but the diff is too big, so please split it into smaller PRs that I'll also not review. (113 chars) -> CHOSEN
+   -> CHOSEN. The worst sentence because it is the truest: it names the concrete artefacts (diff, PRs), sounds exactly like something said across a desk in one breath, and the turn — 'that I'll also not review' — is fresh, not a stock 'it works on my machine'.
+2. LGTM, but have you considered rewriting this in Rust? (53 chars)
+   -> Instantly recognisable, but it is the single most recycled code-review joke; the brief explicitly rewards a fresh angle.
+3. This works, but I would have done it completely differently, and I won't say how. (81 chars)
+   -> Painfully true, yet it is a complaint about the reviewer, not a sentence that lands as a joke on first read.
+4. Can we just hardcode it for now? We'll fix it later — famous last words, ticket #4821, still open. (98 chars)
+   -> Good texture (ticket number!), but it needs the reader to parse the aside; the chosen line needs no parsing at all.
+5. Looks good to me — I only skimmed the 4,000 lines, but the variable names felt confident. (89 chars)
+   -> Funny, but 'felt confident' is a second joke competing with the first; one sentence should carry one laugh.
